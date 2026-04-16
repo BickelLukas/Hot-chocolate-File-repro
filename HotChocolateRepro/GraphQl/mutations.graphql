@@ -1,0 +1,4 @@
+
+mutation CreateTask($input: CreateTaskInput!) {
+    createTask(input: $input)
+}
